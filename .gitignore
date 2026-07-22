@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets — the API key lives in the environment or an untracked .env,
+# never in git
+.env
+
+# NOTE: output/ is deliberately NOT ignored, so a real run's
+# output/casualty_archetypes.json can be committed as evidence.

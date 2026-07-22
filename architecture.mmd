@@ -1,0 +1,21 @@
+flowchart TD
+    BRIEF["Scenario brief<br/>(SCENARIO_BRIEF in crew.py:<br/>POC active-shooter MCI)"]
+    FACTS["design_facts.md<br/>(GDD-distilled design facts)"]
+
+    subgraph CREW["CrewAI sequential crew (crew.py)"]
+        SD["Scenario Designer"]
+        PV["Physiology Validator"]
+        GR["GDD Consistency Reviewer"]
+        DF["Data Formatter"]
+        SD -->|"5 archetype drafts:<br/>persona, injury loadout,<br/>intended SALT category"| PV
+        PV -->|"validated archetypes:<br/>vitals, Pulse conditions/actions,<br/>trajectory + branch points,<br/>validation log"| GR
+        GR -->|"approved archetypes +<br/>findings list, TBD fields tagged"| DF
+    end
+
+    BRIEF --> SD
+    FACTS --> SD
+    FACTS --> PV
+    FACTS --> GR
+
+    DF -->|"schema-enforced JSON<br/>(output_json + output_file)"| OUT[("output/casualty_archetypes.json")]
+    OUT --> GAME["Golden Hour (UE 5.8)<br/>data-driven scenario layer:<br/>casualty actors compose from records,<br/>SALT ground truth derives from physiology"]
