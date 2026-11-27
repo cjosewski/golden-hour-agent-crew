@@ -1,7 +1,5 @@
 # Golden Hour Agent Crew
 
-This repo is my submission for Assignment #3 (Build an Agent Crew) in ELVTR's
-Multi-Agent AI for Game Development course. The crew targets my capstone game,
 **Golden Hour** — a single-player VR serious game (Unreal Engine 5.8, PC
 VR/OpenXR, Quest 3 via wireless streaming) that trains EMS and paramedic
 trainees to triage, treat, and extract casualties from a mass-casualty
