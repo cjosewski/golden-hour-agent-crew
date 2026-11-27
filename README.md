@@ -129,6 +129,3 @@ leave open.
 | Architecture Diagram (1.0) | Mermaid diagram above (rendered by GitHub) and standalone in `architecture.mmd` |
 | README (1.0) | This file |
 
----
-
-Chad Josewski — ELVTR Multi-Agent AI for Game Development, Assignment #3
